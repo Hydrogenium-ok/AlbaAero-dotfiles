@@ -1,0 +1,12 @@
+# Editor / OS noise
+.DS_Store
+*~
+*.swp
+
+# Local backups and runtime state
+*.bak
+*.bak-*
+*.bak.*
+*.enc
+*history*
+__pycache__/

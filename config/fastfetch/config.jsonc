@@ -1,0 +1,40 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
+  "logo": {
+    // Foot поддерживает sixel (не Kitty graphics), поэтому sixel — лучший выбор.
+    "type": "sixel",
+    "source": "/home/ventura/.config/fastfetch/wii.png",
+    // Foot: sixel P1=0 (2:1). wii.png — подготовленный холст 600x704 с прозрачным фоном
+    // и контентом, смещённым вниз: 30x8 ячеек (300x352 px на экране) без перекоса.
+    "width": 30,
+    "height": 8,
+    "position": "left",
+    "padding": {
+      "top": 0,
+      "left": 1,
+      "right": 5
+    }
+  },
+  "display": {
+    "color": {
+      "keys": "#38bdf8",
+      "title": "#38bdf8",
+      "output": "#2c3a4b",
+      "separator": "#38bdf8"
+    }
+  },
+  "modules": [
+    "os",
+    "kernel",
+    {
+      "type": "wm",
+      "key": "WM"
+    },
+    "shell",
+    "terminal",
+    "cpu",
+    "gpu",
+    "memory",
+    "uptime"
+  ]
+}

@@ -1,0 +1,24 @@
+include "./cfg/animation.kdl"
+include "./cfg/autostart.kdl"
+include "./cfg/keybinds.kdl"
+include "./cfg/input.kdl"
+include "./cfg/display.kdl"
+include "./cfg/layout.kdl"
+include "./cfg/rules.kdl"
+include "./cfg/misc.kdl"
+
+prefer-no-csd
+
+
+// ─── Alba Aero: скругление всех окон 14px ───
+window-rule {
+    geometry-corner-radius 14
+    clip-to-geometry true
+}
+
+window-rule {
+    match app-id=r#"^waydroid\."#
+    open-floating true
+    default-column-width { fixed 480; }
+    default-window-height { fixed 840; }
+}

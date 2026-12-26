@@ -1,0 +1,4 @@
+# User templates: keep niri window frames in sync with the Noctalia palette.
+[theme.templates.user.niri-borders]
+input_path  = "$XDG_CONFIG_HOME/noctalia/templates/niri-borders.kdl"
+output_path = "$XDG_CONFIG_HOME/niri/noctalia-borders.kdl"
